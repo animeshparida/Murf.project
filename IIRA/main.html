@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart IVR System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Smart IVR System</h1>
+    <p>Select a service:</p>
+    <select id="service">
+      <option value="healthcare">Healthcare</option>
+      <option value="legal">Legal</option>
+      <option value="finance">Finance</option>
+    </select>
+
+    <button onclick="makeCall()">Start IVR Call</button>
+
+    <div id="status"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
